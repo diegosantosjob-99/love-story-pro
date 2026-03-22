@@ -1,16 +1,18 @@
-# React + Vite
+# Diego & Ana | Love Story
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Single-page experience built with React, Vite, GSAP and Storybook. The project focuses on a cinematic scrolling narrative, responsive layout behavior and component-level visual checks.
 
-Currently, two official plugins are available:
+## Scripts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `npm run dev`: starts the Vite app locally.
+- `npm run build`: generates the production build.
+- `npm run lint`: runs ESLint over the app, config and Storybook files.
+- `npm run storybook`: opens Storybook for isolated component review.
+- `npm run build-storybook`: builds the Storybook static bundle.
+- `npm exec vitest run`: runs Storybook-powered browser tests.
 
-## React Compiler
+## Project Notes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Smooth scrolling is handled with `lenis`.
+- Scroll-based animation is powered by `gsap` + `ScrollTrigger`.
+- Visual regression coverage now comes from real app stories instead of template examples.
