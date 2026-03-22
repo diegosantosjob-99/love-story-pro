@@ -1,0 +1,14 @@
+/* Designing for the Pro Version */
+.char-wrap {
+  overflow: hidden;
+}
+
+.hero-title {
+  position: relative;
+  mix-blend-mode: difference;
+}
+
+.glow-text {
+  color: var(--accent-color);
+  text-shadow: 0 0 15px rgba(204, 255, 0, 0.4);
+}
